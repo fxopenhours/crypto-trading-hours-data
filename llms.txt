@@ -1,0 +1,9 @@
+# Crypto Trading Hours Data
+
+> Spot crypto is 24/7. Liquidity still clusters around weekday London and US hours.
+
+- Spot schedule: 24/7
+- Stronger weekday depth: 13:00-21:00 UTC
+- CME Bitcoin futures are not 24/7
+- Live: https://fxopenhours.com/crypto-trading-hours
+- Dataset: https://github.com/fxopenhours/crypto-trading-hours-data
