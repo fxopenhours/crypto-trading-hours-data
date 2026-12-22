@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.org/Dataset",
+  "name": "FxOpenHours — Crypto trading hours and liquidity windows",
+  "description": "Spot crypto trades 24/7. Usable depth still clusters around weekday London and US hours. CME Bitcoin futures follow a traditional futures week.",
+  "version": "2026.12",
+  "lastUpdated": "2026-12-22",
+  "license": "https://opensource.org/licenses/MIT",
+  "source": "https://fxopenhours.com/crypto-trading-hours",
+  "spot": {
+    "schedule": "24/7",
+    "weekend": "Open, with thinner books and more gap risk than weekdays.",
+    "page": "https://fxopenhours.com/is-crypto-market-open"
+  },
+  "liquidityUtc": [
+    {
+      "window": "00:00-07:00",
+      "depth": "lower",
+      "note": "Asia overnight; thinner majors books."
+    },
+    {
+      "window": "07:00-13:00",
+      "depth": "building",
+      "note": "Europe opens."
+    },
+    {
+      "window": "13:00-21:00",
+      "depth": "highest",
+      "note": "US hours plus London overlap on weekdays."
+    }
+  ],
+  "cmeBitcoinFutures": {
+    "note": "CME cryptocurrency futures follow Globex hours, not 24/7 spot. Confirm the current CME calendar before trading.",
+    "typicalWeek": "Sunday evening through Friday afternoon America/Chicago, with a daily maintenance halt.",
+    "source": "https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.html"
+  },
+  "vsForex": "https://fxopenhours.com/guides/crypto-vs-forex-hours"
+}
